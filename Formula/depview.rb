@@ -1,8 +1,8 @@
 class Depview < Formula
-  desc "Show Swift package dependency trees for packages and Xcode projects"
+  desc "Show dependency trees for Swift packages, Xcode projects and CocoaPods"
   homepage "https://github.com/ninikurshavishvili/depview"
-  url "https://github.com/ninikurshavishvili/depview/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "09ee904f774d5e6b51c45d220731c91c27881bdf7f6d3b22a9bc3673d52bc23a"
+  url "https://github.com/ninikurshavishvili/depview/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "1b30ac8b58cc77315af192532471d8dce9819c3be877efc7a107ace31074bfea"
   license "MIT"
 
   # swift-tools-version 6.0 needs Xcode 16; depview itself needs macOS 13.
